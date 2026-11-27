@@ -1,6 +1,6 @@
 # Safaricom: Telco or Bank? A Sum-of-the-Parts Valuation
 
-An Excel model that values Safaricom by splitting it into **M-Pesa** and **the rest of the group**, valuing each with its own multiple, and comparing the result with the market price. It then reverses the model to ask a different question: *what is the market already paying for M-Pesa?*
+An Excel model that values Safaricom by splitting it into **M-Pesa** and **the rest of the group**, valuing each with its own multiple and comparing the result with the market price. It then reverses the model to ask a different question: *what is the market already paying for M-Pesa?*
 
 ![Summary of results](summary.png)
 
